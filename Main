@@ -1,0 +1,15 @@
+class Solution {
+    public boolean isPalindrome(int x) {
+        
+        //Convert the integer to a String
+        String original = Integer.toString(x);
+
+        //Manipulates the String
+        String reversed = new StringBuilder(original)
+        .reverse()
+        .toString();
+
+        //Compare the original and reversed
+        return original.equals(reversed);
+    }
+}
